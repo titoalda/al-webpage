@@ -3105,3 +3105,19 @@ footer {
 }
 
 ﻿
+
+/* Reflejo que sigue al puntero sobre el logo del hero. Solo con raton real;
+   static/scripts/sheen.js mueve --mx/--my y sube --sheen al entrar en el hero. */
+.hero-logo-wrap{position:relative;display:block;line-height:0}
+.hero-logo-sheen{display:none}
+@media (hover:hover) and (pointer:fine){
+    .hero-logo-sheen{
+        display:block;position:absolute;inset:0;pointer-events:none;
+        opacity:var(--sheen,0);transition:opacity .6s ease;
+        background:radial-gradient(circle 90px at var(--mx,50%) var(--my,50%),rgba(255,255,255,.55),rgba(255,255,255,0) 70%);
+        -webkit-mask-size:100% 100%;mask-size:100% 100%;
+        -webkit-mask-position:center;mask-position:center;
+        -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+    }
+}
+@media (prefers-reduced-motion:reduce){.hero-logo-sheen{display:none}}

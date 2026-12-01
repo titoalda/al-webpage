@@ -26,7 +26,7 @@ Proiektu global hau ebazteko, lan-fluxua lau fase estrategikotan egituratu zen:
 
 **Diseinu eta Estilo Editoriala:** Erretikula modular zorrotz baten pean egituratutako 100 orrialde baino gehiagoko argitalpenaren diseinu globala. Formatuaren ikus-kohesioa ziurtatzeko, hierarkia tipografikoak eta irakurketa-erritmoak bateratzen dituen Estilo Editorialeko Eskuliburu zehatz bat garatu zen.
 
-**Ekoizpen Teknikoa:** Arte finalen planteamendua eta prestaketa premium objektu gisa fisikoki ekoizteko: *offset* inprimaketa FSC ziurtagiridun paper naturalean, hariz jositako ageriko koadernaketa, azalean logotipoaren lehorreko estanpazioko (kolpe lehorra) akaberak eta estutxe edukitzaile zurrun bat.
+**Ekoizpen Teknikoa:** Arte finalen planteamendua eta prestaketa premium objektu gisa fisikoki ekoizteko: *offset* inprimaketa paper naturalean, hariz jositako ageriko koadernaketa, azalean logotipoaren lehorreko estanpazioko (kolpe lehorra) akaberak eta estutxe edukitzaile zurrun bat.
 
 ## Fitxa teknikoa
 

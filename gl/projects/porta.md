@@ -26,7 +26,7 @@ Para resolver este proxecto global, o fluxo de traballo estruturouse en catro fa
 
 **Deseño e Estilo Editorial:** Deseño global da publicación de máis de 100 páxinas estruturada baixo unha retícula modular estrita. Para asegurar a cohesión visual do formato, desenvolveuse un Manual de Estilo Editorial exhaustivo que unifica as xerarquías tipográficas e os ritmos de lectura.
 
-**Produción Técnica:** Formulación e preparación de artes finais para a súa produción física como obxecto premium: impresión *offset* en papel natural certificado FSC, encadernación vista cosida a fío, acabados con estampación en seco (golpe seco) do logotipo na portada e un estoxo contedor ríxido.
+**Produción Técnica:** Formulación e preparación de artes finais para a súa produción física como obxecto premium: impresión *offset* en papel natural, encadernación vista cosida a fío, acabados con estampación en seco (golpe seco) do logotipo na portada e un estoxo contedor ríxido.
 
 ## Ficha técnica
 

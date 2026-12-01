@@ -26,7 +26,7 @@ Per resoldre aquest projecte global, el flux de treball es va estructurar en qua
 
 **Disseny i Estil Editorial:** Disseny global de la publicació de més de 100 pàgines estructurada sota una retícula modular estricta. Per assegurar la cohesió visual del format, es va desenvolupar un Manual d'Estil Editorial exhaustiu que unifica les jerarquies tipogràfiques i els ritmes de lectura.
 
-**Producció Tècnica:** Plantejament i preparació d'arts finals per a la seva producció física com a objecte premium: impressió *offset* en paper natural certificat FSC, enquadernació vista cosida amb fil, acabats amb estampació en sec (cop sec) del logotip a la portada i un estoig contenidor rígid.
+**Producció Tècnica:** Plantejament i preparació d'arts finals per a la seva producció física com a objecte premium: impressió *offset* en paper natural, enquadernació vista cosida amb fil, acabats amb estampació en sec (cop sec) del logotip a la portada i un estoig contenidor rígid.
 
 ## Fitxa tècnica
 

@@ -26,7 +26,7 @@ To resolve this global project, the workflow was structured into four strategic 
 
 **Editorial Design and Style:** Global design of the publication of over 100 pages, structured on a strict modular grid. To ensure the visual cohesion of the format, an exhaustive Editorial Style Manual was developed, unifying typographic hierarchies and reading rhythms.
 
-**Technical Production:** Planning and preparation of final artwork for its physical production as a premium object: *offset* printing on FSC-certified natural paper, exposed thread-sewn binding, blind embossing of the logo on the cover and a rigid slipcase.
+**Technical Production:** Planning and preparation of final artwork for its physical production as a premium object: *offset* printing on natural paper, exposed thread-sewn binding, blind embossing of the logo on the cover and a rigid slipcase.
 
 ## Technical details
 
