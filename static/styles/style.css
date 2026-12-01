@@ -3114,7 +3114,7 @@ footer {
     .hero-logo-sheen{
         display:block;position:absolute;inset:0;pointer-events:none;
         opacity:var(--sheen,0);transition:opacity .6s ease;
-        background:radial-gradient(circle 80px at var(--mx,50%) var(--my,50%),rgba(170,177,190,.95) 0%,rgba(120,127,140,.9) 40%,rgba(84,90,102,.75) 72%,rgba(84,90,102,0) 100%),linear-gradient(115deg,rgba(60,64,72,0) 0%,rgba(150,156,168,.45) 45%,rgba(60,64,72,0) 100%);
+        background:radial-gradient(circle 50px at var(--mx,50%) var(--my,50%),rgba(170,177,190,.95) 0%,rgba(120,127,140,.9) 40%,rgba(84,90,102,.75) 72%,rgba(84,90,102,0) 100%),linear-gradient(115deg,rgba(60,64,72,0) 0%,rgba(150,156,168,.45) 45%,rgba(60,64,72,0) 100%);
         -webkit-mask-size:100% 100%;mask-size:100% 100%;
         -webkit-mask-position:center;mask-position:center;
         -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
